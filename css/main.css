@@ -33,6 +33,7 @@
 
     text-decoration: none;
     color: var(--text);
+    margin-left: 2rem;
 }
 
 /* Logo */
@@ -62,21 +63,32 @@
 .nav_rechts {
     display: flex;
     align-items: center;
-    gap: var(--space-md);
+    gap: 3.5rem;
 
     list-style: none;
-    margin: 0;
+    margin-right: 2rem;
     padding: 0;
 }
 
 .nav_rechts a {
+    display: inline-block;
+
+    width: 6rem;
+    padding: 0.6rem 0;
+
+    text-align: center;
+
     color: var(--text);
     text-decoration: none;
-    transition: opacity 0.2s ease;
+    border-radius: 0.75rem;
+
+    transition: background 0.2s ease;
 }
 
+
 .nav_rechts a:hover {
-    opacity: 0.65;
+     background: rgba(0, 0, 0, 0.08);
+     border-radius: 2rem;
 }
 
 /* Hero Section */
