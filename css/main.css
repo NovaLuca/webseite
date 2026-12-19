@@ -1,5 +1,4 @@
-
-/* Navigation ------------------------------------------------------------------------*/
+/* Navigation */
 
 .header {
     display: flex;
@@ -7,57 +6,100 @@
     align-items: center;
 
     position: absolute;
-    top: 0.5rem;
-    z-index: 10;
     top: 0.75rem;
-    left: 0px;
-    right: 0px;
-    
-    padding-inline: 3.5rem;
-    background-color: aqua;
+    left: 0.75rem;
+    right: 0.75rem;
+    z-index: 10;
+
+    padding: 0.5rem 1.5rem;
+
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid var(--border);
+    border-radius: 2rem;
+
+    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.12);
 }
-/* Logo */
 
-.logo img {
-    height: clamp(50px, 4.5vw, 200px);
-    width: auto;
-    display: block;
-}
 
-/* Navigation */
+/* Company */
 
-.nav_links {
+.company {
     display: flex;
     align-items: center;
-    justify-content: flex-start;
-    list-style: none;
-    gap: var(--space-md);
-}
+    gap: 0.75rem;
 
-.nav_links a {
     text-decoration: none;
+    color: var(--text);
 }
 
-/* Hero Section -----------------------------------------------------------------------------*/
+/* Logo */
+
+.logo {
+    display: block;
+    height: clamp(40px, 4vw, 80px);
+    width: auto;
+}
+
+/* Company Name */
+
+.company h1 {
+    margin: 0;
+
+    font-family: system-ui, sans-serif;
+    font-size: clamp(1rem, 1.4vw, 1.4rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+
+    color: var(--text);
+}
+
+
+/* Navigation Rechts */
+
+.nav_rechts {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav_rechts a {
+    color: var(--text);
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.nav_rechts a:hover {
+    opacity: 0.65;
+}
+
+/* Hero Section */
 
 .hero {
     position: relative;
     height: 100svh;
     overflow: hidden;
-
 }
 
-.hero-video {
+/* Hero Video */
 
+.hero-video {
     position: absolute;
     inset: 0;
 
     width: 100%;
     height: 100%;
+
     object-fit: cover;
+
     opacity: 0;
     transition: opacity 1.5s ease;
-
 }
 
 .hero-video.active {
