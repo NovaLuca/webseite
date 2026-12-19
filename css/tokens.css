@@ -1,0 +1,22 @@
+/* DESIGN TOKENS */
+
+:root {
+
+    /* Colors */
+    --bg: #F5F5F5;
+    --text: #111111;
+    --border: #D9D9D9;
+
+     /* Spacing */
+    --space-sm: 12px;
+    --space-md: 20px;
+    --space-lg: 32px;
+    
+    /* Effects */
+    --overlay: rgba(0, 0, 0, 0.4);
+    --transition: 200ms ease;
+
+    /* Responsive */
+    --page-padding: clamp(16px, 5vw, 80px);
+    --logo-height: clamp(42px, 3vw, 80px);
+}
