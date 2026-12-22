@@ -1,0 +1,103 @@
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .card img,
+    .card-content,
+    .card-price {
+        transition: none;
+    }
+}
+
+@media (hover: none) {
+    .card-price {
+        opacity: 0.9;
+        transform: none;
+    }
+}
+
+@media (max-width: 750px) {
+    .header {
+        gap: 1rem;
+    }
+
+    .logo {
+        height: 45px;
+    }
+
+    .about {
+        padding: 6rem 5%;
+    }
+
+    .cards {
+        gap: 1.5rem;
+    }
+
+    .card {
+        flex-basis: 100%;
+        max-width: 500px;
+        min-height: 380px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        width: calc(100% - 2rem);
+        gap: 0.5rem;
+        padding: 0.6rem;
+    }
+
+    .company {
+        gap: 0.4rem;
+    }
+
+    .company h1 {
+        font-size: 0.95rem;
+    }
+
+    .logo {
+        height: 38px;
+    }
+
+    .nav_rechts {
+        gap: 0;
+    }
+
+    .nav_rechts a {
+        padding: 0.55rem 0.65rem;
+        font-size: 0.85rem;
+    }
+
+    .content {
+        bottom: 18%;
+    }
+
+    .content h2 {
+        font-size: clamp(2rem, 10vw, 3rem);
+    }
+}
+
+@media (max-width: 750px) {
+
+    .about-us-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3rem;
+    }
+
+    .about-us-highlight {
+        width: 100%;
+        min-height: 180px;
+    }
+
+    .contact-cards {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact-card {
+        max-width: none;
+    }
+
+    .contact-note {
+        padding: 1.5rem;
+    }
+}
